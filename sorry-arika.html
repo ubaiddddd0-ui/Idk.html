@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Arika 🥺</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#5c2333;
+    --blush:#f6d9cf;
+    --cream:#fff6ef;
+    --gold:#c99a5b;
+    --ludo-red:#c1443c;
+    --ludo-green:#4a7c59;
+    --ludo-yellow:#d9a441;
+    --ludo-blue:#3f6b8f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:radial-gradient(circle at 20% 10%, #7a3245, var(--maroon) 60%);
+    font-family:'Nunito',sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:30px;
+    overflow-x:hidden;
+    position:relative;
+  }
+  .heart{
+    position:fixed;
+    top:-40px;
+    font-size:20px;
+    opacity:0.85;
+    animation:fall linear infinite;
+    pointer-events:none;
+    z-index:0;
+  }
+  @keyframes fall{
+    to{ transform:translateY(110vh) rotate(360deg); opacity:0; }
+  }
+  .card{
+    background:var(--cream);
+    border-radius:22px;
+    max-width:540px;
+    width:100%;
+    padding:38px 34px 30px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.4);
+    position:relative;
+    z-index:1;
+    border:2px solid var(--gold);
+  }
+  .ludo-strip{
+    display:flex;
+    gap:6px;
+    justify-content:center;
+    margin-bottom:18px;
+  }
+  .ludo-strip span{
+    width:14px;height:14px;border-radius:4px;
+    display:inline-block;
+  }
+  .ludo-strip span:nth-child(1){background:var(--ludo-red);}
+  .ludo-strip span:nth-child(2){background:var(--ludo-green);}
+  .ludo-strip span:nth-child(3){background:var(--ludo-yellow);}
+  .ludo-strip span:nth-child(4){background:var(--ludo-blue);}
+  .ludo-strip span:nth-child(5){background:var(--ludo-red);}
+  .ludo-strip span:nth-child(6){background:var(--ludo-green);}
+  h1{
+    font-family:'Dancing Script', cursive;
+    color:var(--maroon);
+    text-align:center;
+    font-size:2.6rem;
+    margin:0 0 6px;
+  }
+  .subtitle{
+    text-align:center;
+    color:var(--gold);
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    font-size:0.75rem;
+    margin-bottom:20px;
+  }
+  p.msg{
+    color:#3a2126;
+    line-height:1.9;
+    font-size:1.05rem;
+    margin:0 0 14px;
+  }
+  .promises{
+    background:var(--blush);
+    border-radius:14px;
+    padding:16px 20px;
+    margin:20px 0;
+  }
+  .promises h3{
+    margin:0 0 10px;
+    color:var(--maroon);
+    font-size:1rem;
+  }
+  .promises ul{
+    margin:0;
+    padding-left:20px;
+    color:#4a2b34;
+    line-height:1.8;
+  }
+  .actions{
+    display:flex;
+    gap:12px;
+    justify-content:center;
+    margin-top:26px;
+    flex-wrap:wrap;
+  }
+  button{
+    border:none;
+    border-radius:30px;
+    padding:12px 26px;
+    font-family:'Nunito',sans-serif;
+    font-weight:800;
+    font-size:0.95rem;
+    cursor:pointer;
+    transition:transform 0.15s ease;
+  }
+  button:active{transform:scale(0.95);}
+  .btn-yes{
+    background:var(--maroon);
+    color:var(--cream);
+  }
+  .btn-no{
+    background:transparent;
+    color:var(--maroon);
+    border:2px solid var(--maroon);
+  }
+  .result{
+    text-align:center;
+    margin-top:20px;
+    font-family:'Dancing Script', cursive;
+    font-size:1.8rem;
+    color:var(--maroon);
+    min-height:40px;
+  }
+  .footer-note{
+    text-align:center;
+    margin-top:18px;
+    font-size:0.85rem;
+    color:#8a5a63;
+    font-style:italic;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="ludo-strip">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <h1>Sorry Arika 🥺💔</h1>
+  <div class="subtitle">Ek chhoti si arzi meri Jaan ki taraf se</div>
+
+  <p class="msg">Jana, please maaf karden na. Arika meri Jaan, mujhe pata hai maine tang kiya, aur ab bas ek hi khwaish hai — ke tum muskura do aur mujhe maaf kar do.</p>
+
+  <div class="promises">
+    <h3>Pakka waada 🤞</h3>
+    <ul>
+      <li>Mood swings ke days mein tang paka nahi karunga</li>
+      <li>Baby ko cherunga nahi</li>
+      <li>Ludo mein gotiyan peetunga nahi 😤➡️🙈</li>
+    </ul>
+  </div>
+
+  <p class="msg">I love you more than anything, Jaan. Please maaf karden na. 💗</p>
+
+  <div class="actions">
+    <button class="btn-yes" onclick="sayYes()">Maaf kar diya ✅</button>
+    <button class="btn-no" onclick="sayNo()">Thoda soch rahi hun 🤔</button>
+  </div>
+
+  <div class="result" id="result"></div>
+
+  <div class="footer-note">Baki irritate to karunga mein tabiyat theek hone ke baad 🤧💋</div>
+</div>
+
+<script>
+  const messages = ["Ek dua thi Jaan, please 🥺", "Achaaa please na, main sach mein sorry hun 💗", "Meri Jaan, ek chance aur? 🙏"];
+  let clickCount = 0;
+
+  function sayYes(){
+    document.getElementById('result').innerText = "I love you too, paagal insaan 😍💕";
+    burstHearts(30);
+  }
+
+  function sayNo(){
+    document.getElementById('result').innerText = messages[clickCount % messages.length];
+    clickCount++;
+    burstHearts(6);
+  }
+
+  function burstHearts(count){
+    for(let i=0;i<count;i++){
+      const h = document.createElement('div');
+      h.className = 'heart';
+      h.innerText = ['💗','💕','😍','🥺','💋'][Math.floor(Math.random()*5)];
+      h.style.left = Math.random()*100 + 'vw';
+      h.style.animationDuration = (3 + Math.random()*3) + 's';
+      h.style.fontSize = (16 + Math.random()*16) + 'px';
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(), 7000);
+    }
+  }
+
+  // gentle ambient hearts on load
+  burstHearts(8);
+</script>
+
+</body>
+</html>
